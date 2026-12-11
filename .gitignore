@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+temp/*
+!temp/.gitkeep
+*.mp3
+*.wav
